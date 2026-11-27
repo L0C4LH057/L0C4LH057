@@ -73,6 +73,11 @@ I architect multi-agent AI systems, hunt vulnerabilities, and ship production mu
 
 <br/><br/>
 
+<!-- 30-DAY CONTRIBUTION ACTIVITY GRAPH -->
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=L0C4LH057&bg_color=0d1117&color=8b949e&line=00D4FF&point=E63946&area=true&area_color=00D4FF&hide_border=true" alt="Contribution Activity Graph" />
+
+<br/><br/>
+
 <!-- SUBTLE ANIMATED FOOTER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a192f,100:0d1117&height=100&section=footer&animation=fadeIn" width="100%" alt="Footer" />
 
