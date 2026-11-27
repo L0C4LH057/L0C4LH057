@@ -1,226 +1,79 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0d0d,50:0a192f,100:0d0d0d&height=200&section=header&text=&fontSize=52&fontColor=58a6ff&fontAlignY=40&desc=AI%20Engineer%20%E2%80%A2%20Security%20Researcher%20%E2%80%A2%20Builder&descAlignY=60&descAlign=50&animation=fadeIn&stroke=58a6ff&strokeWidth=1" width="100%"/>
+<!-- SUBTLE ANIMATED HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a192f,100:0d1117&height=150&section=header&text=L0C4LH057&fontSize=46&fontColor=00D4FF&fontAlignY=42&animation=fadeIn" width="100%" alt="L0C4LH057" />
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&multiline=false&repeat=true&width=780&height=60&lines=Building+AI+for+Everyone+%E2%80%94+Not+Just+Developers+%F0%9F%A7%A0;Autonomous+Agents+%7C+Agentic+Workflows+%7C+AI+Systems+%F0%9F%A4%96;RL+%2B+Ensemble+Trading+Agents+%F0%9F%93%88;Cybersecurity+Researcher+%7C+Bug+Bounty+Hunter+%F0%9F%9B%A1%EF%B8%8F;Making+Powerful+AI+Accessible+to+All+%F0%9F%8C%8D" alt="Typing Animation" />
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=L0C4LH057&label=Profile+Views&color=0d1117&style=flat-square&labelColor=58a6ff" />
+<!-- TYPING MOTION -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1200&color=00D4FF&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=40&lines=AI+Systems+Engineer+%C2%B7+Offensive+Security+Researcher;Building+Multi-Agent+Systems%2C+RAG+%26+Multi-Tenant+SaaS;Founder+%40+Brainiacs+Innovation+%26+CyberNexus" alt="Typing Animation" />
 
 </div>
 
 ---
 
-<div align="center">
+<img align="right" width="290" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation" />
 
-## ◈ Who I Am
+### Bashir Kabir Zarewa <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="24" alt="wave" />
 
-</div>
+**AI Systems Engineer · Offensive Security Researcher · Founder**  
+📍 Kano, Nigeria
 
-<img align="right" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+I architect multi-agent AI systems, hunt vulnerabilities, and ship production multi-tenant SaaS platforms. Currently leading **Brainiacs Innovation** and **CyberNexus**, and serving as CTO at **NexaCare**.
 
-```yaml
-handle     : L0C4LH057
-location   : Lagos, Nigeria 🇳🇬
-education  : BSc. Cybersecurity
+<br/>
 
-experience :
-  ai_engineering      : 5+ years
-  offensive_security  : 4+ years
-
-mission    : >
-  Build AI that augments everyone —
-  not just the technically fluent.
-  Remove the gatekeeping. Ship real value.
-
-currently  :
-  - Universal AI Personal Assistant
-  - AI Integration for Businesses
-  - Autonomous Trading Agents (RL + Ensemble)
-  - CyberNexus: AI Security Platform
-```
+[Blog](https://l0c4lh057.github.io) · [Email](mailto:breezylte@gmail.com) · [X](https://x.com/bashirkabirz) · [LinkedIn](https://www.linkedin.com/in/bashir-kabir-zarewa-18b67718a/) · [HackerOne](https://hackerone.com/L0C4LH057) · [Bugcrowd](https://bugcrowd.com/L0C4LH057)
 
 <br clear="right"/>
 
 ---
 
-<div align="center">
+### Selected Work
 
-## ◈ What I'm Building
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 Universal AI Personal Assistant
-AI augmentation built for **everyone** — not just developers. A context-aware, adaptive assistant for work, learning, and daily life. No technical background required.
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AI Integration & Agentic Workflows
-End-to-end design and deployment of **AI agents, automation pipelines, and multi-agent systems** for businesses ready to operate at a new level.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📈 AI-Powered Trading Agents
-Autonomous agents built with **reinforcement learning and ensemble methods** — market analysis, signal generation, and precise trade execution under real market conditions.
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ CyberNexus
-Multi-agent cybersecurity platform for **autonomous threat detection and response**. AI-native security operations, built from the ground up.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔐 [Extract](https://github.com/L0C4LH057/Extract)
-Browser-based **OSINT and endpoint discovery** tool for bug bounty hunters. Automates the tedious so you can focus on the find.
-
-</td>
-<td width="50%" valign="top">
-
-### 🌍 AI for Accessibility (Nigeria)
-AI tools built for **underserved communities and PWDs** in Nigeria — native language support, assistive interfaces, inclusive design.
-
-</td>
-</tr>
-</table>
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **CyberNexus** | Autonomous multi-agent AI penetration testing and remediation platform | `LangGraph` `Docker` `RAG` |
+| **CampusGrid** | Multi-tenant school management SaaS with isolated DBs and mobile apps | `Laravel` `MySQL` `Flutter` |
+| **NexaCare HMS** | Offline-capable Hospital Management System with clinical ERP and AI CFO | `Laravel` `AI Agents` |
+| **EDU Vault** | RAG microservice generating curriculum-aligned CBT assessments | `FastAPI` `Qdrant` `LLMs` |
+| **AstraMap** | Mars terrain visualization and pathfinding platform | `Rust` `Axum` `Cesium` |
+| **[Extract](https://github.com/L0C4LH057/Extract)** | Browser-based OSINT and endpoint discovery tool for bug bounty recon | `AppSec` `OSINT` |
 
 ---
 
-<div align="center">
-
-## ◈ Tech Stack
-
-### AI & Intelligent Systems
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,python&theme=dark" />
-
-<br/>
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=flat-square&logo=chainlink&logoColor=58a6ff)
-![OpenAI](https://img.shields.io/badge/OpenAI-000000?style=flat-square&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white)
-![Reinforcement Learning](https://img.shields.io/badge/Reinforcement_Learning-0a192f?style=flat-square&color=0a192f)
-![Ensemble Methods](https://img.shields.io/badge/Ensemble_Methods-0a192f?style=flat-square&color=0a192f)
-
-### Backend & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=go,nodejs,laravel,php,docker,postgres,redis,mongodb&theme=dark" />
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=nextjs,typescript,javascript&theme=dark" />
-
-### Security & Research
-
-<img src="https://skillicons.dev/icons?i=kali,linux&theme=dark" />
-
-<br/>
-
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burp-suite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
-
-</div>
-
----
+### Stack
 
 <div align="center">
 
-## ◈ Current Focus
-
-| Area | Focus |
-|------|-------|
-| 🧠 **Human-Centered AI** | Removing friction from everyday life through intelligent, accessible systems |
-| 🤖 **Agentic Systems** | Agents that reason, plan, and execute across complex multi-step workflows |
-| 📈 **Assistive Trading** | RL + ensemble agents for accuracy, reliability, and autonomous execution |
-| 🔴 **AI Red Teaming** | LLM security research — prompt injection, jailbreaks, adversarial robustness |
-| 🌍 **AI Accessibility** | Building for underserved communities and PWDs across Nigeria |
-
-</div>
-
----
-
-<div align="center">
-
-## ◈ GitHub Stats
-
-<br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=L0C4LH057&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=L0C4LH057&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=21262d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e" />
-
-<br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=L0C4LH057&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e" />
-
-<br/>
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=L0C4LH057&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&area_color=0a192f" />
-
-</div>
-
----
-
-<div align="center">
-
-## ◈ Writing & Thinking
-
-</div>
-
-I write about building AI systems, security research, and creating technology for markets that are often overlooked.
-
-> 📝 *Blog & newsletter coming soon — follow on [Twitter / X](https://twitter.com/bashirkabirz) for early access and updates.*
-
----
-
-<div align="center">
-
-## ◈ Let's Connect
-
-<br/>
-
-I'm open to collaborating on **AI products, agentic system design, security research, and accessibility technology.**
-
-<br/>
-
-<a href="mailto:breezylte@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=58a6ff" />
-</a>
-&nbsp;
-<a href="https://twitter.com/bashirkabirz">
-  <img src="https://img.shields.io/badge/Twitter-0d1117?style=for-the-badge&logo=twitter&logoColor=58a6ff" />
-</a>
-&nbsp;
-<a href="https://linkedin.com/in/bashir">
-  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" />
-</a>
-&nbsp;
-<a href="https://hackerone.com/L0C4LH057">
-  <img src="https://img.shields.io/badge/HackerOne-0d1117?style=for-the-badge&logo=hackerone&logoColor=58a6ff" />
-</a>
-&nbsp;
-<a href="https://bugcrowd.com/L0C4LH057">
-  <img src="https://img.shields.io/badge/Bugcrowd-0d1117?style=for-the-badge&logo=bugcrowd&logoColor=58a6ff" />
-</a>
+<img src="https://skillicons.dev/icons?i=python,pytorch,rust,fastapi,laravel,php,nodejs,go,nextjs,ts,flutter,docker,postgres,mysql,redis,nginx,cloudflare,linux,kali&perline=10&theme=dark" alt="Tech Stack" />
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a192f,100:0d1117&height=120&section=footer&text=Building+the+Future+of+AI&fontSize=20&fontColor=58a6ff&fontAlignY=65&animation=fadeIn" width="100%"/>
+`LangGraph` · `LangChain` · `Qdrant` · `MCP` · `Ollama` · `Burp Suite` · `Metasploit` · `Wireshark` · `OWASP`
+
+</div>
+
+---
+
+### Contributions & Activity
+
+<div align="center">
+
+<!-- ANIMATED CONTRIBUTION SNAKE -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/L0C4LH057/L0C4LH057/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/L0C4LH057/L0C4LH057/output/github-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/L0C4LH057/L0C4LH057/output/github-snake-dark.svg" width="100%" />
+</picture>
+
+<br/><br/>
+
+<!-- TRANSPARENT STATS & STREAK -->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=L0C4LH057&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=00D4FF&icon_color=00D4FF&text_color=8b949e" alt="GitHub Stats" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=L0C4LH057&hide_border=true&background=00000000&stroke=30363d&ring=00D4FF&fire=E63946&currStreakLabel=00D4FF&sideLabels=8b949e&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="GitHub Streak" />
+
+<br/><br/>
+
+<!-- SUBTLE ANIMATED FOOTER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a192f,100:0d1117&height=100&section=footer&animation=fadeIn" width="100%" alt="Footer" />
 
 </div>
